@@ -1,20 +1,30 @@
-SEC Idiomas — Combined update v30
+SEC Idiomas — New Listening Activities — v31
 
-This single package includes ALL pending changes from v28 plus the corrected Conversation #02 PDF supplied afterward.
+Adds:
+INTERMEDIATE
+- Listening 39 — Interviewing an Entrepreneur
+- Listening 40 — Homelessness
 
-Included:
-- Basic 1 Unit 22 — Routine (new PDF)
-- Basic 1 Unit 23 — My Days (new PDF)
-- Basic 1 Unit 24 — People's Routines (new PDF)
-- Basic 1 Unit 25 — Yesterday (new PDF)
-- Basic 2 Conversation #02 — Feelings (exact corrected PDF supplied by user)
+ADVANCED
+- Listening 31 — Happiness and Value
+- Listening 32 — Writing a Research Report
+- Listening 33 — Standing Out in a Graduate School Application
+- Listening 34 — Why Do We Drink?
+- Listening 35 — The Origins of Language
+- Listening 36 — Brain Training Apps
+- Listening 37 — The Science of Pain
+- Listening 38 — Studying Biology
+- Listening 39 — Ethics
+- Listening 40 — The Calendar
 
-Existing Unit 22–25 audio files are not replaced.
+Each item includes:
+- Audio
+- Student PDF
+- Teacher's Guide in Teacher Area
 
 Install:
 1. Extract this ZIP into the ROOT of the repository.
-2. Allow folders to merge and files to be replaced.
+2. Allow folder merging and file replacement.
 3. Commit and Push in GitHub Desktop.
-
-Test:
-https://classes.secidiomas.com.br/?v=30
+4. Test student site: https://classes.secidiomas.com.br/?v=31
+5. Test Teacher Area: https://classes.secidiomas.com.br/teacher.html?v=31
