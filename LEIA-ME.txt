@@ -1,30 +1,11 @@
-SEC Idiomas — New Listening Activities — v31
+SEC Idiomas — Basic 1 Unit 11 Audio Replacement — v32
 
-Adds:
-INTERMEDIATE
-- Listening 39 — Interviewing an Entrepreneur
-- Listening 40 — Homelessness
-
-ADVANCED
-- Listening 31 — Happiness and Value
-- Listening 32 — Writing a Research Report
-- Listening 33 — Standing Out in a Graduate School Application
-- Listening 34 — Why Do We Drink?
-- Listening 35 — The Origins of Language
-- Listening 36 — Brain Training Apps
-- Listening 37 — The Science of Pain
-- Listening 38 — Studying Biology
-- Listening 39 — Ethics
-- Listening 40 — The Calendar
-
-Each item includes:
-- Audio
-- Student PDF
-- Teacher's Guide in Teacher Area
+This update replaces ONLY the audio for Basic 1 — Unit 11 — Sports with the new Sports.mp3 provided by the user.
 
 Install:
 1. Extract this ZIP into the ROOT of the repository.
-2. Allow folder merging and file replacement.
+2. Allow folder merge and file replacement.
 3. Commit and Push in GitHub Desktop.
-4. Test student site: https://classes.secidiomas.com.br/?v=31
-5. Test Teacher Area: https://classes.secidiomas.com.br/teacher.html?v=31
+
+Test:
+https://classes.secidiomas.com.br/?v=32
