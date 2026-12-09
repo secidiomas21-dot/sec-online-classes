@@ -1,11 +1,15 @@
-SEC Idiomas — Basic 1 Unit 11 Audio Replacement — v32
+SEC Idiomas — Replace Unit Audios — v33
 
-This update replaces ONLY the audio for Basic 1 — Unit 11 — Sports with the new Sports.mp3 provided by the user.
+This update replaces only:
+- Basic 1 Unit 16 — Places to Go — audio.mp3
+- Advanced Unit 79 — Failure — audio.mp3
+
+All other material remains unchanged.
 
 Install:
-1. Extract this ZIP into the ROOT of the repository.
-2. Allow folder merge and file replacement.
+1. Extract this ZIP into the repository root.
+2. Allow folder merge / file replacement.
 3. Commit and Push in GitHub Desktop.
 
 Test:
-https://classes.secidiomas.com.br/?v=32
+https://classes.secidiomas.com.br/?v=33
