@@ -9,18 +9,20 @@
   <meta http-equiv="Pragma" content="no-cache">
   <meta http-equiv="Expires" content="0">
   <title>Teacher Materials</title>
-  <link rel="stylesheet" href="assets/style-20260909-v16.css?v=33">
+  <link rel="stylesheet" href="assets/style-20260909-v16.css?v=35">
+  <link rel="stylesheet" href="assets/teacher-layout-20261210-v35.css?v=35">
 </head>
 <body data-page="teacher" class="teacher-page-locked">
   <main id="teacher-list-page" class="page active teacher-protected" hidden>
     <div class="shell">
       <div class="topbar">
-        <a class="back-button" href="index.html?v=33">← Library</a>
+        <a id="teacher-library-back" class="back-button" href="index.html?v=35">← Library</a>
+        <button id="teacher-hub-back" class="back-button" type="button" hidden>← Teacher Materials</button>
       </div>
       <h1 class="page-title">Teacher Materials</h1>
-      <p class="teacher-intro">Choose a listening to open the audio, Listening PDF and Teacher’s Guide together.</p>
+      <p id="teacher-intro" class="teacher-intro">Choose a section.</p>
       <div id="teacher-sections" class="teacher-sections"></div>
-      <div class="footer">SEC Idiomas · Build 2026.12.09-v33</div>
+      <div class="footer">SEC Idiomas · Build 2026.12.10-v35</div>
     </div>
   </main>
 
@@ -32,10 +34,10 @@
       <header class="viewer-head">
         <span id="teacher-viewer-badge" class="badge"></span>
         <h1 id="teacher-viewer-title"></h1>
-        <p>Audio, Listening PDF and Teacher’s Guide</p>
+        <p id="teacher-viewer-description">Audio, Listening PDF and Teacher’s Guide</p>
       </header>
       <div id="teacher-media-stack" class="media-stack"></div>
-      <div class="footer">SEC Idiomas · Build 2026.12.09-v33</div>
+      <div class="footer">SEC Idiomas · Build 2026.12.10-v35</div>
     </div>
   </main>
 
@@ -49,15 +51,16 @@
         <input id="teacher-password" class="teacher-password-input" type="password" autocomplete="current-password" required>
         <p id="teacher-login-error" class="teacher-login-error" role="alert" hidden></p>
         <div class="teacher-gate-actions teacher-gate-actions-single">
-          <a class="ghost-button" href="index.html?v=33">← Library</a>
+          <a class="ghost-button" href="index.html?v=35">← Library</a>
           <button class="primary-link teacher-submit-button" type="submit">Enter</button>
         </div>
       </form>
     </section>
   </div>
-  <script src="assets/teacher-auth-20260721-v13.js?v=33"></script>
-  <script src="assets/teacher-gate-20260721-v13.js?v=33"></script>
-  <script src="assets/catalog-20261209-v33.js?v=33"></script>
-  <script src="assets/teacher-app-20260720-v11.js?v=33"></script>
+  <script src="assets/teacher-auth-20260721-v13.js?v=35"></script>
+  <script src="assets/teacher-gate-20260721-v13.js?v=35"></script>
+  <script src="assets/catalog-20261210-v35.js?v=35"></script>
+  <script src="assets/welcome-class-20261210-v35.js?v=35"></script>
+  <script src="assets/teacher-app-20261210-v35.js?v=35"></script>
 </body>
 </html>

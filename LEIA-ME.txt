@@ -1,15 +1,23 @@
-SEC Idiomas — Replace Unit Audios — v33
+SEC Idiomas — Teacher Area + Welcome Class Basic 1 — v35
 
-This update replaces only:
-- Basic 1 Unit 16 — Places to Go — audio.mp3
-- Advanced Unit 79 — Failure — audio.mp3
+IMPORTANT: This package already includes the Teacher Area organization from v34.
+If you did not install v34, install ONLY this v35 package over your current v33 repository.
 
-All other material remains unchanged.
+Teacher Area organization:
+- Listening Intermediate
+- Listening Advanced
+- Welcome Class
 
-Install:
-1. Extract this ZIP into the repository root.
-2. Allow folder merge / file replacement.
-3. Commit and Push in GitHub Desktop.
+Welcome Class added:
+- Basic 1
+  - Welcome Class 01 — Numbers
+  - Audio player first
+  - PDF below
+
+Installation:
+1. Extract this ZIP into the ROOT of the repository.
+2. Allow folders to merge and files to be replaced.
+3. Commit and Push with GitHub Desktop.
 
 Test:
-https://classes.secidiomas.com.br/?v=33
+https://classes.secidiomas.com.br/teacher.html?v=35
