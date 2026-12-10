@@ -1,23 +1,19 @@
-SEC Idiomas — Teacher Area + Welcome Class Basic 1 — v35
+SEC Idiomas — Teacher Area visual organization — v36
 
-IMPORTANT: This package already includes the Teacher Area organization from v34.
-If you did not install v34, install ONLY this v35 package over your current v33 repository.
+Cumulative update based on v35.
 
-Teacher Area organization:
-- Listening Intermediate
-- Listening Advanced
-- Welcome Class
+Changes:
+- Teacher password popup now uses a neutral gray accent instead of Intermediate yellow.
+- Welcome Class is the first card in Teacher Area.
+- Welcome Class hub card uses neutral gray.
+- Listening Intermediate remains yellow.
+- Listening Advanced remains red.
+- Welcome Class > Basic 1 > Numbers from v35 remains included.
 
-Welcome Class added:
-- Basic 1
-  - Welcome Class 01 — Numbers
-  - Audio player first
-  - PDF below
-
-Installation:
+Install:
 1. Extract this ZIP into the ROOT of the repository.
-2. Allow folders to merge and files to be replaced.
-3. Commit and Push with GitHub Desktop.
+2. Merge folders and replace files when asked.
+3. Commit and Push in GitHub Desktop.
 
 Test:
-https://classes.secidiomas.com.br/teacher.html?v=35
+https://classes.secidiomas.com.br/teacher.html?v=36

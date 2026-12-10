@@ -1,0 +1,6 @@
+:root{--teacher-neutral:#a3a3a3;--teacher-neutral-soft:#d4d4d4}
+.teacher-gate-card{border-color:rgba(163,163,163,.24)!important;background:#111115!important}
+.teacher-gate-card .badge{color:var(--teacher-neutral-soft)!important;background:rgba(163,163,163,.14)!important}
+.teacher-gate-card .teacher-password-input:focus{border-color:var(--teacher-neutral)!important;box-shadow:0 0 0 3px rgba(163,163,163,.16)!important}
+.teacher-gate-card .teacher-submit-button{background:var(--teacher-neutral)!important;color:#101018!important}
+.teacher-gate-card .teacher-submit-button:hover{background:#b8b8b8!important}
