@@ -1,19 +1,14 @@
-SEC Idiomas — Teacher Area visual organization — v36
-
-Cumulative update based on v35.
+SEC Idiomas — Teacher Area v37
 
 Changes:
-- Teacher password popup now uses a neutral gray accent instead of Intermediate yellow.
-- Welcome Class is the first card in Teacher Area.
-- Welcome Class hub card uses neutral gray.
-- Listening Intermediate remains yellow.
-- Listening Advanced remains red.
-- Welcome Class > Basic 1 > Numbers from v35 remains included.
+- Teacher Area audio player no longer follows the page while scrolling.
+- Teacher password updated as requested.
+- All v36 Teacher Area organization, colors and Welcome Class materials are retained.
 
 Install:
 1. Extract this ZIP into the ROOT of the repository.
-2. Merge folders and replace files when asked.
-3. Commit and Push in GitHub Desktop.
+2. Allow folders to merge and files to be replaced.
+3. Commit and Push with GitHub Desktop.
 
 Test:
-https://classes.secidiomas.com.br/teacher.html?v=36
+https://classes.secidiomas.com.br/teacher.html?v=37

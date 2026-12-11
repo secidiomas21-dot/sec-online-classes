@@ -1,8 +1,8 @@
 (() => {
   'use strict';
 
-  const STORAGE_KEY = 'sec-teacher-access-v13';
-  const PASSWORD_HASH = '59c30328f911934418f5e63a36c11130ec641a8cc35f7ac3655d86b600fa20c6';
+  const STORAGE_KEY = 'sec-teacher-access-v37';
+  const PASSWORD_HASH = 'e6a8a379ed47e996cce7613a38ddbd077840ed18028b2ec718b0b99cfa60a16c';
 
   async function sha256(value) {
     const data = new TextEncoder().encode(value);
